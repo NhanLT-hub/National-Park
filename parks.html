@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>National Parks Explorer - Parks</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Skip to Main Content (Accessibility Requirement) -->
+    <a class="skip-link" href="#main-content">Skip to Main Content</a>
+
+    <header>
+        <h1>&#127794; National Parks Explorer</h1>
+    </header>
+
+    <nav>
+        <!-- Nav image styled via descendant selector nav img (width: 10%) -->
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/24701-nature-natural-beauty.jpg/320px-24701-nature-natural-beauty.jpg"
+             alt="Nature landscape thumbnail">
+        <a href="index.html">Home</a>
+        <a href="parks.html">Parks</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- id="main-content" is the target for the skip link -->
+    <main id="main-content">
+
+        <h2>Explore the Parks</h2>
+        <p>
+            Browse our curated collection of must-visit National Parks across the United States.
+            Each park offers a unique ecosystem, landscape, and set of activities to enjoy.
+        </p>
+
+        <!-- =============================================
+             GRID SECTION — 2-column grid layout
+             ============================================= -->
+        <section>
+            <h2>Parks by Region (Grid Layout)</h2>
+            <p>The grid below organizes parks into a two-column layout for easy browsing.</p>
+
+            <div class="grid">
+
+                <div class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Grand_canyon_skywalk.jpg/320px-Grand_canyon_skywalk.jpg"
+                         alt="Grand Canyon — skywalk over the vast canyon">
+                    <h3>Grand Canyon — Arizona</h3>
+                    <p>
+                        Carved by the Colorado River over millions of years. Best visited at sunrise
+                        or sunset when the canyon walls glow with warm colors.
+                    </p>
+                    <p><strong>Top Activities:</strong> Rim Trail hike, Mule rides, Rafting</p>
+                </div>
+
+                <div class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/YellowstonefallJUN05.jpg/320px-YellowstonefallJUN05.jpg"
+                         alt="Yellowstone waterfall with lush green canyon walls">
+                    <h3>Yellowstone — Wyoming</h3>
+                    <p>
+                        The world's first national park, established in 1872. Famous for its
+                        geothermal features and abundant wildlife including bison and wolves.
+                    </p>
+                    <p><strong>Top Activities:</strong> Old Faithful, Wildlife watching, Boating</p>
+                </div>
+
+                <div class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Yosemite_Valley_from_Tunnel_View.jpg/320px-Yosemite_Valley_from_Tunnel_View.jpg"
+                         alt="Yosemite Valley panoramic with El Capitan visible">
+                    <h3>Yosemite — California</h3>
+                    <p>
+                        A UNESCO World Heritage Site with glacier-carved valleys and iconic
+                        landmarks like El Capitan, Half Dome, and Bridalveil Fall.
+                    </p>
+                    <p><strong>Top Activities:</strong> Rock climbing, Hiking, Photography</p>
+                </div>
+
+                <div class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Zion_angels_landing_view.jpg/320px-Zion_angels_landing_view.jpg"
+                         alt="Zion National Park steep red sandstone canyon walls">
+                    <h3>Zion — Utah</h3>
+                    <p>
+                        Utah's oldest national park with towering sandstone cliffs up to 2,000 feet
+                        and the famous Narrows — a hike through the Virgin River.
+                    </p>
+                    <p><strong>Top Activities:</strong> Angels Landing, The Narrows, Canyoneering</p>
+                </div>
+
+                <div class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Estes_Park_and_RMNP.jpg/320px-Estes_Park_and_RMNP.jpg"
+                         alt="Rocky Mountain National Park with snow-capped peaks">
+                    <h3>Rocky Mountain — Colorado</h3>
+                    <p>
+                        Over 60 mountain peaks above 12,000 feet. Trail Ridge Road is one of the
+                        highest paved roads in North America.
+                    </p>
+                    <p><strong>Top Activities:</strong> Hiking, Scenic drives, Stargazing</p>
+                </div>
+
+                <div class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Acadia_-_Otter_Point.jpg/320px-Acadia_-_Otter_Point.jpg"
+                         alt="Acadia National Park rocky coastline with ocean view">
+                    <h3>Acadia — Maine</h3>
+                    <p>
+                        The only national park in New England, featuring rugged Atlantic coastline,
+                        rocky beaches, and the summit of Cadillac Mountain.
+                    </p>
+                    <p><strong>Top Activities:</strong> Carriage roads, Sea kayaking, Birdwatching</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- =============================================
+             FLEX SECTION — Flex layout for activities
+             Note: images here are NOT affected by
+             .grid img rule (different parent class)
+             ============================================= -->
+        <section>
+            <h2>Popular Park Activities (Flex Layout)</h2>
+            <p>
+                National parks offer countless ways to explore. Here are some of the most
+                popular activities enjoyed by millions of visitors each year.
+            </p>
+
+            <div class="flex">
+
+                <div class="item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Hiking_in_the_Alps.jpg/320px-Hiking_in_the_Alps.jpg"
+                         alt="Person hiking on a mountain trail with scenic views">
+                    <h3>Hiking</h3>
+                    <p>From easy walks to strenuous backcountry routes, parks offer trails for every skill level.</p>
+                </div>
+
+                <div class="item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Camping_in_the_forest.jpg/320px-Camping_in_the_forest.jpg"
+                         alt="Tent camping in a forest clearing at dusk">
+                    <h3>Camping</h3>
+                    <p>Sleep under a canopy of stars in some of the most scenic locations on Earth.</p>
+                </div>
+
+                <div class="item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Bison_skull_pile_edit.jpg/320px-Bison_skull_pile_edit.jpg"
+                         alt="Wildlife observation — bison in a open grassland">
+                    <h3>Wildlife Watching</h3>
+                    <p>Spot bison, bears, wolves, elk, and hundreds of bird species in their natural habitats.</p>
+                </div>
+
+                <div class="item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Whitewater_kayaking.jpg/320px-Whitewater_kayaking.jpg"
+                         alt="Kayaker navigating whitewater rapids in a river">
+                    <h3>Water Sports</h3>
+                    <p>Kayaking, canoeing, rafting, and fishing opportunities abound in park waterways.</p>
+                </div>
+
+                <div class="item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/PNG_transparency_demonstration_1.png/320px-PNG_transparency_demonstration_1.png"
+                         alt="Photographer capturing a landscape at golden hour">
+                    <h3>Photography</h3>
+                    <p>Capture stunning landscapes, wildlife, and natural phenomena found nowhere else.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <h2>Planning Your Visit</h2>
+            <article>
+                <h3>When to Go</h3>
+                <p>
+                    Most parks are open year-round, but peak season varies by location.
+                    Consider visiting in the shoulder seasons (spring or fall) to enjoy
+                    pleasant weather with fewer crowds.
+                </p>
+                <ul>
+                    <li>Spring: Wildflowers bloom, waterfalls are at peak flow</li>
+                    <li>Summer: Warmest weather, all facilities open, most crowded</li>
+                    <li>Fall: Brilliant foliage colors, cooler temperatures, thinner crowds</li>
+                    <li>Winter: Snow activities, dramatic scenery, very few visitors</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>America the Beautiful Pass</h3>
+                <p>
+                    For just $80 per year, the America the Beautiful Annual Pass provides
+                    access to over 2,000 federal recreation sites, including all 63 National Parks.
+                    It quickly pays for itself if you visit two or more parks in a year.
+                </p>
+            </article>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>National Parks Explorer &mdash; A Web Design Class Project</p>
+        <p><a href="https://www.nps.gov" target="_blank">Visit the official NPS website</a></p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>National Parks Explorer - Contact</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Skip to Main Content (Accessibility Requirement) -->
+    <a class="skip-link" href="#main-content">Skip to Main Content</a>
+
+    <header>
+        <h1>&#127794; National Parks Explorer</h1>
+    </header>
+
+    <nav>
+        <!-- Nav image styled via descendant selector nav img (width: 10%) -->
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/24701-nature-natural-beauty.jpg/320px-24701-nature-natural-beauty.jpg"
+             alt="Nature landscape thumbnail">
+        <a href="index.html">Home</a>
+        <a href="parks.html">Parks</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- id="main-content" is the target for the skip link -->
+    <main id="main-content">
+
+        <h2>Contact Us</h2>
+        <p>
+            Have a question, suggestion, or just want to share your park experience?
+            We'd love to hear from you! Fill out the form below and we'll get back to
+            you as soon as possible.
+        </p>
+
+        <section>
+            <h2>Send Us a Message</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="yourname@example.com" required>
+
+                <label for="park">Favorite National Park</label>
+                <select id="park" name="park">
+                    <option value="">-- Select a park --</option>
+                    <option value="grand-canyon">Grand Canyon</option>
+                    <option value="yellowstone">Yellowstone</option>
+                    <option value="yosemite">Yosemite</option>
+                    <option value="zion">Zion</option>
+                    <option value="rocky-mountain">Rocky Mountain</option>
+                    <option value="acadia">Acadia</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="subject">Subject *</label>
+                <input type="text" id="subject" name="subject" placeholder="What is your message about?" required>
+
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" rows="6"
+                          placeholder="Tell us about your park experience or ask a question..." required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+        </section>
+
+        <section>
+            <h2>Other Ways to Connect</h2>
+
+            <article>
+                <h3>About This Project</h3>
+                <p>
+                    This website was created as a Web Design class project to practice
+                    HTML structure and CSS styling techniques including flexbox, CSS grid,
+                    and accessibility best practices.
+                </p>
+            </article>
+
+            <article>
+                <h3>Official National Park Service</h3>
+                <p>
+                    For official park information, visit the
+                    <a href="https://www.nps.gov" target="_blank">National Park Service website</a>.
+                    You can find operating hours, entrance fees, trail maps, and reservation
+                    information for all 63 national parks.
+                </p>
+                <ul>
+                    <li>Phone: 1-202-208-3818 (NPS Headquarters)</li>
+                    <li>Website: <a href="https://www.nps.gov" target="_blank">www.nps.gov</a></li>
+                    <li>Emergency in a park: Call 911 or contact a park ranger</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Volunteer Opportunities</h3>
+                <p>
+                    Want to give back to the parks you love? The National Park Service
+                    welcomes over 300,000 volunteers annually. Opportunities range from
+                    trail maintenance and habitat restoration to visitor education programs.
+                </p>
+            </article>
+        </section>
+
+        <!-- Flex layout used on the contact page for info cards -->
+        <section>
+            <h2>Quick Contact Info</h2>
+            <div class="flex">
+                <div class="item">
+                    <h3>&#128205; Visit</h3>
+                    <p>National Park Service<br>1849 C Street NW<br>Washington, DC 20240</p>
+                </div>
+                <div class="item">
+                    <h3>&#128222; Call</h3>
+                    <p>NPS Main Line:<br>1-202-208-3818<br>Mon–Fri, 9am–5pm EST</p>
+                </div>
+                <div class="item">
+                    <h3>&#128140; Write</h3>
+                    <p>Use the contact form above or email us through the official NPS website.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>National Parks Explorer &mdash; A Web Design Class Project</p>
+        <p><a href="https://www.nps.gov" target="_blank">Visit the official NPS website</a></p>
+    </footer>
+
+</body>
+</html>
